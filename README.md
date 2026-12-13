@@ -1,20 +1,28 @@
-# 映作 0.1.67.133 Windows 公测版
+# 映作 0.1.67.149 Windows 公测版
 
-适用 Windows x64 与 Chrome。连接器需要 Node.js 24 或更高版本（含 npm），以及已安装的 Codex。安装连接器时会从 npm 下载固定版本的图片解码运行库。
+**[下载 Windows x64 公测安装包](https://github.com/870090934/yingzuo-downloads/releases/download/v0.1.67.149/Yingzuo-0.1.67.149-Windows-x64.zip)** · [SHA-256 校验文件](https://github.com/870090934/yingzuo-downloads/releases/download/v0.1.67.149/SHA256SUMS.txt) · [历史版本](https://github.com/870090934/yingzuo-downloads/releases)
+
+适用于 Windows x64 和 Chrome。请准备 Node.js 24 或更高版本（含 npm）及 Codex。安装连接器时需要联网从 npm 下载锁定版本的图片解码库。各模型通道请使用自己的账号或配置。
+
+## 本次更新
+
+- 人物卡可在选择窗内多选同框，首位为主人物。三视图支持上传、拖入、粘贴和自定义生成提示词。
+- 新增正文提示词库，支持快速保存、搜索、填入和追加常用片段。
+- 删除参考分组时保留资产库原图。已勾选样片时可以留空正文生成。
+- 改进 EvoLink 任务状态查询和成图下载。短暂断线后会尝试核对原任务，不会自动重新提交生成。
+
+## 从旧版升级
+
+1. 等待正在运行的任务结束，关闭映作页面。保留原来的 Chrome 用户资料和扩展目录，**不要卸载扩展**。
+2. 将新版 ZIP 完整解压到新文件夹。双击新版的 `安装连接器.cmd`，确认连接器安装成功。本次更新包含连接器改动。
+3. 用新版 `extension` 文件夹中的内容覆盖原扩展目录内的同名文件。保持原目录路径不变。
+4. 打开 `chrome://extensions`，在映作卡片上点「重新加载」。确认版本为 `0.1.67.149`，再进入映作设置检查本机连接。
 
 ## 首次安装
 
-1. 下载 Release 附件里的 Windows ZIP，把全部文件解压到固定目录。Chrome 会从这里读取扩展。
-2. 双击「安装连接器.cmd」。看到连接器注册回读成功后再继续。
-3. 在 Chrome 打开 `chrome://extensions`，开启「开发者模式」，点「加载已解压的扩展程序」，选择解压目录里的 `extension`。
-4. 点击工具栏里的映作，在设置中检查本机连接器。启用哪个模型通道，就使用自己相应的账号或配置。
+1. 下载 Windows x64 安装包，完整解压到固定目录。GitHub 自动生成的 Source code 压缩包不含安装程序。
+2. 双击 `安装连接器.cmd`，确认连接器安装成功。
+3. 打开 `chrome://extensions`，开启「开发者模式」，点「加载已解压的扩展程序」，选择解压目录中的 `extension`。
+4. 打开映作，在设置中检查本机连接器并配置需要的通道。
 
-已有安装请保留原扩展的目录和 Chrome 用户资料。关闭映作页面后在原目录更新扩展文件，再到扩展管理页点「重新加载」。请勿先卸载扩展，以免清除其中的本地资料。需要同步连接器时，在新 ZIP 解压目录运行「安装连接器.cmd」。
-
-版本号为 `0.1.67.133`，固定扩展 ID 为 `njiggaadepdfngcneidcciogcaiacpnc`。可以用 PowerShell 的 `Get-FileHash -Algorithm SHA256 <ZIP 文件路径>` 对照下载页的校验文件。
-
-## 下载文件
-
-- **Yingzuo-0.1.67.133-Windows-x64.zip** 为完整的映作扩展与连接器安装文件。首次安装连接器时会从 npm 下载图像解码库。
-- **SHA256SUMS.txt** 为安装包校验值。
-[官网下载页](https://github.com/870090934/yingzuo-downloads/releases)
+扩展 ID 为 `njiggaadepdfngcneidcciogcaiacpnc`。可在下载目录用 PowerShell 执行 `Get-FileHash .\Yingzuo-0.1.67.149-Windows-x64.zip -Algorithm SHA256`，与同版 `SHA256SUMS.txt` 核对。
