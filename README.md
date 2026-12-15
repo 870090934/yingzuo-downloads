@@ -1,28 +1,31 @@
-# 映作 0.1.67.149 Windows 公测版
+# 映作 1.0.3 Windows 公测版
 
-**[下载 Windows x64 公测安装包](https://github.com/870090934/yingzuo-downloads/releases/download/v0.1.67.149/Yingzuo-0.1.67.149-Windows-x64.zip)** · [SHA-256 校验文件](https://github.com/870090934/yingzuo-downloads/releases/download/v0.1.67.149/SHA256SUMS.txt) · [历史版本](https://github.com/870090934/yingzuo-downloads/releases)
+**[下载映作 1.0.3 Windows x64 安装包](https://github.com/870090934/yingzuo-downloads/releases/download/v1.0.3.0/Yingzuo-1.0.3.0-Windows-x64.zip)** · [SHA-256 校验文件](https://github.com/870090934/yingzuo-downloads/releases/download/v1.0.3.0/SHA256SUMS.txt) · [历史版本](https://github.com/870090934/yingzuo-downloads/releases)
 
-适用于 Windows x64 和 Chrome。请准备 Node.js 24 或更高版本（含 npm）及 Codex。安装连接器时需要联网从 npm 下载锁定版本的图片解码库。各模型通道请使用自己的账号或配置。
+Chrome 和更新器显示的四段版本为 `1.0.3.0`。首次安装只需下载上面的 ZIP。其他 `.gz`、`.json` 附件供在线更新器使用。GitHub 自动生成的 Source code 压缩包不含安装程序。
 
-## 本次更新
+## 本版变化
 
-- 人物卡可在选择窗内多选同框，首位为主人物。三视图支持上传、拖入、粘贴和自定义生成提示词。
-- 新增正文提示词库，支持快速保存、搜索、填入和追加常用片段。
-- 删除参考分组时保留资产库原图。已勾选样片时可以留空正文生成。
-- 改进 EvoLink 任务状态查询和成图下载。短暂断线后会尝试核对原任务，不会自动重新提交生成。
+- 工作台支持逐位开关同框人物。停用会保留人物和选图，重新启用即可继续使用。连续切换后立即生成也会使用最新选择。
+- 人物卡支持点选三视图切换大图、单张移除。改善图库滚动、作品预览与跨页操作。
+- 专业配置器统一布局，调整灯位和强度时可实时查看提示词变化。
+- 修复取消勾选正文后重开草稿仍可能带上正文的问题，恢复四段版本号以兼容在线更新。
 
-## 从旧版升级
+## 已安装映作
 
-1. 等待正在运行的任务结束，关闭映作页面。保留原来的 Chrome 用户资料和扩展目录，**不要卸载扩展**。
-2. 将新版 ZIP 完整解压到新文件夹。双击新版的 `安装连接器.cmd`，确认连接器安装成功。本次更新包含连接器改动。
-3. 用新版 `extension` 文件夹中的内容覆盖原扩展目录内的同名文件。保持原目录路径不变。
-4. 打开 `chrome://extensions`，在映作卡片上点「重新加载」。确认版本为 `0.1.67.149`，再进入映作设置检查本机连接。
+**0.1.67.151 及以后已启用在线更新的版本**可进入独立工作台的「设置 → 在线更新 → 检查更新」，确认后点「下载并安装」。每隔约 6 小时自动检查，安装需要手动确认。更新前先保存编辑、等任务和备份结束，保持工作台及 Chrome 开发者模式开启。
+
+**更早版本、提示版本号无效或更新器不可用**时，请手动更新一次。
+
+1. 保存草稿，等任务和备份结束。在 `chrome://extensions` 暂时停用映作，**不要移除扩展**。将新 ZIP 完整解压到现用目录以外。
+2. 原安装在桌面「映作人物卡插件」的用户，双击新包内的「更新当前映作.cmd」。其他位置请按包内「在线更新说明.md」指定当前安装根目录。
+3. 重新启用扩展，确认显示 `1.0.3.0` 后再打开工作台。保留解压目录以便回退。
 
 ## 首次安装
 
-1. 下载 Windows x64 安装包，完整解压到固定目录。GitHub 自动生成的 Source code 压缩包不含安装程序。
-2. 双击 `安装连接器.cmd`，确认连接器安装成功。
-3. 打开 `chrome://extensions`，开启「开发者模式」，点「加载已解压的扩展程序」，选择解压目录中的 `extension`。
-4. 打开映作，在设置中检查本机连接器并配置需要的通道。
+准备 Windows x64、Chrome、Node.js 24 或更高版本和 Codex。请使用自己的模型账号和配置。
 
-扩展 ID 为 `njiggaadepdfngcneidcciogcaiacpnc`。可在下载目录用 PowerShell 执行 `Get-FileHash .\Yingzuo-0.1.67.149-Windows-x64.zip -Algorithm SHA256`，与同版 `SHA256SUMS.txt` 核对。
+1. 将 ZIP 解压到长期保留的文件夹，双击「安装连接器.cmd」。
+2. 打开 `chrome://extensions`，开启并保持开发者模式，点击「加载已解压的扩展程序」，选择解压后的 `extension` 文件夹。
+3. 打开映作，在设置中检查本机连接器与在线更新。固定扩展 ID 为 `njiggaadepdfngcneidcciogcaiacpnc`。
+
